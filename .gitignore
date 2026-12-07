@@ -135,6 +135,7 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+titanic_env/
 .env
 .envrc
 .venv
