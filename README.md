@@ -126,7 +126,7 @@ Use the prediction and export cells in [Main.ipynb](Main.ipynb). The checkout do
 | [Data/train.csv](Data/train.csv) | Labeled training data |
 | [Data/test.csv](Data/test.csv) | Unlabeled competition inputs |
 
-New outputs depend on the notebook run. The repository also contains historical artifacts: [model comparison CSV](model_evaluation_results/model_comparison_results.csv), [evaluation CSV](model_evaluation_results/model_evaluation_results.csv), [archived submission](model_evaluation_results/titanic_submission.csv), and [model inventory](model_saved/models_inventory.json). These are archived observations, not a fresh reproduction or verified leaderboard result. Only load pickle files from a trusted source.
+New outputs depend on the notebook run. The repository also contains historical artifacts: [model comparison CSV](model_evaluation_results/model_comparison_results.csv), [evaluation CSV](model_evaluation_results/model_evaluation_results.csv), [archived submission](model_evaluation_results/titanic_submission.csv), and [model inventory](model_saved/models_inventory.json). These are archived observations, not a fresh reproduction or verified leaderboard result. Only load pickle files from a trusted source. The archived [prediction script](model_saved/load_and_predict_20251016_134039.py) refers to a `saved_models/` directory and a preprocessing artifact that is not present in the tracked tree. Its preprocessing step is also a placeholder. Treat it as historical material rather than a working inference entry point.
 
 ---
 
