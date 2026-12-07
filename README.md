@@ -74,34 +74,30 @@ cd titanic-survival-prediction
 # Create environment
 python -m venv titanic_env
 source titanic_env/bin/activate  # Linux/Mac
-# titanic_env\Scripts\activate  # Windows
+# .\titanic_env\Scripts\Activate.ps1  # Windows PowerShell
 
-# Install requirements
-pip install -r requirements.txt
+# Install notebook dependencies
+python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn xgboost joblib
 ```
 
 ### **Download Dataset**
 1. Go to [Kaggle Titanic](https://www.kaggle.com/c/titanic/data)
 2. Download `train.csv` & `test.csv`
-3. Place in `data/` folder
+3. Use the existing `Data/` directory (case-sensitive). The CSV files are already tracked in this checkout.
 
 ### **Run Pipeline**
 ```bash
-# Run complete analysis (5 minutes)
-jupyter notebook Titanic_Survival_Prediction.ipynb
-
-# OR one command
-python run_pipeline.py
+jupyter notebook Main.ipynb
 ```
 
-**Output:** `titanic_submission.csv` ✅ **Kaggle Ready!**
+**Expected output after a successful notebook run:** `titanic_submission.csv`.
 
 ---
 
 ## 📋 **Usage**
 
 ### **Interactive Jupyter Notebook**
-1. Open `Titanic_Survival_Prediction.ipynb`
+1. Open [`Main.ipynb`](Main.ipynb) or the historical [`Code/Titanic_Survival_Prediction_Project.ipynb`](Code/Titanic_Survival_Prediction_Project.ipynb). The original notebooks use Colab paths; adjust the input CSV paths to your checkout if needed.
 2. Run all cells **sequentially**
 3. **9 Sections** with progress indicators:
    ```
