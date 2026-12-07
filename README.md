@@ -15,7 +15,7 @@
 
 ## 📖 **Project Overview**
 
-**🏆 Kaggle Competition Top Performer Pipeline**  
+**Educational Kaggle competition pipeline**  
 This project implements a **complete end-to-end Machine Learning workflow** to predict passenger survival on the Titanic using the [Kaggle Titanic Dataset](https://www.kaggle.com/c/titanic). 
 
 **🎯 Key Achievements:**
@@ -126,7 +126,7 @@ Use the prediction and export cells in [Main.ipynb](Main.ipynb). The checkout do
 | [Data/train.csv](Data/train.csv) | Labeled training data |
 | [Data/test.csv](Data/test.csv) | Unlabeled competition inputs |
 
-Generated outputs depend on the notebook run and are not assumed to be tracked files.
+New outputs depend on the notebook run. The repository also contains historical artifacts: [model comparison CSV](model_evaluation_results/model_comparison_results.csv), [evaluation CSV](model_evaluation_results/model_evaluation_results.csv), [archived submission](model_evaluation_results/titanic_submission.csv), and [model inventory](model_saved/models_inventory.json). These are archived observations, not a fresh reproduction or verified leaderboard result. Only load pickle files from a trusted source.
 
 ---
 
@@ -269,7 +269,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**✅ Ready for Kaggle Submission! Submit `titanic_submission.csv` now!** 🎯
+**Review the generated submission before uploading to Kaggle.** 🎯
 
 ---
 
@@ -307,5 +307,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **FamilySize**: +4.8% boost
 - **Test Predictions**: **140/418 survived** (33.5%)
 
-**✅ Output:** `titanic_submission.csv` - **Kaggle Score: 0.78-0.82** (Top 20%)  
+**✅ Output:** `titanic_submission.csv` - Kaggle leaderboard score not verified  
 **⏱️ Total Runtime:** 5 minutes | **📁 Files:** 15+ plots + models
