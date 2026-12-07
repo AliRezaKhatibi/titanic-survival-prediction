@@ -68,7 +68,7 @@ This project implements a **complete end-to-end Machine Learning workflow** to p
 ### **Installation**
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/titanic-survival-prediction.git
+git clone https://github.com/AliRezaKhatibi/titanic-survival-prediction.git
 cd titanic-survival-prediction
 
 # Create environment
