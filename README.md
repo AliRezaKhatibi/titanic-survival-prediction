@@ -99,7 +99,7 @@ jupyter notebook Main.ipynb
 ### **Interactive Jupyter Notebook**
 1. Open [`Main.ipynb`](Main.ipynb) or the historical [`Code/Titanic_Survival_Prediction_Project.ipynb`](Code/Titanic_Survival_Prediction_Project.ipynb). The original notebooks use Colab paths; adjust the input CSV paths to your checkout if needed.
 2. Run all cells **sequentially**
-3. **9 Sections** with progress indicators:
+3. **10 Sections** with progress indicators:
    ```
    ✅ Section 1: Data Loading
    ✅ Section 2: EDA & Visualizations
@@ -113,52 +113,20 @@ jupyter notebook Main.ipynb
    ✅ Section 10: Save Models
    ```
 
-### **Make Predictions**
-```python
-from pipeline import TitanicPredictor
+### **Make predictions**
 
-# Initialize
-predictor = TitanicPredictor(model_path='best_model.pkl')
+Use the prediction and export cells in [Main.ipynb](Main.ipynb). The checkout does not contain `pipeline.py` or `src/pipeline.py`; a standalone `TitanicPredictor` class is not provided. Run the preceding preprocessing and training cells first, and verify that the submission contains one row per test passenger.
 
-# Predict single passenger
-data = {
-    'Pclass': 1, 'Sex': 'female', 'Age': 29, 
-    'SibSp': 0, 'Parch': 0, 'Fare': 211.28,
-    'Embarked': 'S'
-}
-prediction = predictor.predict_survival(data)
-print(f"Survival Probability: {prediction:.2%}")
-```
+## Verified entry points
 
----
+| Path | Purpose |
+|---|---|
+| [Main.ipynb](Main.ipynb) | Notebook entry point |
+| [Code/Titanic_Survival_Prediction_Project.ipynb](Code/Titanic_Survival_Prediction_Project.ipynb) | Historical notebook |
+| [Data/train.csv](Data/train.csv) | Labeled training data |
+| [Data/test.csv](Data/test.csv) | Unlabeled competition inputs |
 
-## 🏗️ **Project Structure**
-
-```
-titanic-survival-prediction/
-│
-├── 📁 data/
-│   ├── train.csv
-│   └── test.csv
-│
-├── 📁 notebooks/
-│   └── Titanic_Survival_Prediction.ipynb  # Main pipeline
-│
-├── 📁 src/
-│   ├── pipeline.py              # ML Pipeline
-│   ├── models.py               # Model definitions
-│   └── utils.py                # Helper functions
-│
-├── 📁 outputs/
-│   ├── titanic_submission.csv  # Kaggle submission ✅
-│   ├── model_comparison.csv
-│   ├── best_model.pkl
-│   └── visualizations/         # 15+ plots
-│
-├── 📄 requirements.txt
-├── 📄 README.md               # This file!
-└── 📄 LICENSE
-```
+Generated outputs depend on the notebook run and are not assumed to be tracked files.
 
 ---
 
@@ -208,9 +176,9 @@ ensemble = VotingClassifier([
 
 ## 🏆 **Kaggle Submission Guide**
 
-1. **Download:** `outputs/titanic_submission.csv`
+1. **Generate:** `titanic_submission.csv` by running the notebook and locating the exported file
 2. **Upload to Kaggle:** Titanic Competition
-3. **Expected Score:** **0.78-0.82** (Top 20%)
+3. **Score:** Determined by Kaggle after submission; no leaderboard rank is guaranteed.
 4. **Pro Tips:**
    - Submit immediately ✅
    - Ensemble top 2 models
